@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "@types/jasmine": "^5.1.14",
+    "@types/node": "^25.0.5",
+    "jasmine": "^5.13.0",
+    "protractor": "^7.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "test": "protractor protractor.conf.js",
+    "test:ts": "protractor protractor.conf.ts",
+    "webdriver:update": "webdriver-manager update",
+    "webdriver:start": "webdriver-manager start"
+  }
+}
